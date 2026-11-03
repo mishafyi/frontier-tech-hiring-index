@@ -1,0 +1,32 @@
+sector,clearance,open_roles_at_least
+All,Can be obtained after hire,1376
+All,Secret,1284
+All,TS/SCI,1128
+All,Top Secret,903
+All,Level not named,117
+All,Public Trust,66
+AI,TS/SCI,75
+AI,Top Secret,17
+AI,Secret,10
+AI,Can be obtained after hire,8
+AI,Level not named,7
+AI,Public Trust,5
+Defense,Secret,970
+Defense,Can be obtained after hire,653
+Defense,Top Secret,550
+Defense,TS/SCI,254
+Defense,Level not named,67
+Other,Public Trust,57
+Other,TS/SCI,20
+Other,Can be obtained after hire,19
+Other,Secret,19
+Other,Top Secret,10
+Other,Level not named,2
+Robotics,Public Trust,4
+Robotics,Can be obtained after hire,2
+Robotics,Secret,1
+Space,TS/SCI,779
+Space,Can be obtained after hire,694
+Space,Top Secret,326
+Space,Secret,284
+Space,Level not named,41
