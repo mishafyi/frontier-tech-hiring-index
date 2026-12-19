@@ -1,0 +1,1571 @@
+company,sector,open_roles,clearance_held_at_least,clearance_obtainable_at_least
+SpaceX,Space,3537,127,102
+Anduril Industries,Defense,2436,1235,596
+Blue Origin,Space,1694,85,27
+OpenAI,AI,669,13,1
+Shield AI,Defense,613,120,132
+Anthropic,AI,577,12,1
+The Aerospace Corporation,Space,483,282,179
+Rocket Lab,Space,462,73,75
+CesiumAstro,Space,427,8,11
+Alpaca Health,Other,405,0,0
+Databricks,AI,377,24,3
+Relativity Space,Space,347,18,13
+Stripe,Other,335,0,0
+ASML,Other,324,0,0
+Saronic,Defense,320,30,14
+Waymo,Robotics,256,0,0
+Palantir Technologies,Defense,241,96,24
+Northrop Grumman,Space,230,128,89
+Zipline,Robotics,227,0,0
+menta,Other,213,0,0
+Firefly Aerospace,Space,212,2,5
+Base Power Company,Other,211,0,0
+Harvey AI,AI,206,0,0
+Voyager Space,Space,204,53,49
+Sierra Space,Space,199,64,35
+True Anomaly,Defense,198,62,60
+Vast,Space,186,1,4
+Axiom Space,Space,185,1,2
+Talkiatry,Other,184,0,0
+Applied Intuition,Other,183,19,6
+Boeing,Space,176,59,111
+Skydio,Defense,171,1,7
+Legion Health,Other,154,0,0
+Astranis,Space,142,5,1
+JPL,Space,141,17,8
+Commonwealth Fusion Systems,Other,139,0,0
+Apex Space,Space,138,10,1
+Vantor,Space,131,81,16
+Navan,Other,129,0,0
+Perplexity,AI,128,0,0
+Fivetran,AI,127,0,0
+Radiant,Other,127,0,0
+Plaid,Other,123,0,0
+Ursa Major,Space,123,85,38
+Atoms,Other,119,0,0
+Varda Space,Space,116,6,5
+EliseAI,AI,114,0,0
+Flexport,Other,114,0,0
+Profound,AI,113,0,0
+Sierra AI,AI,111,0,0
+Scale AI,AI,110,33,0
+Muon Space,Space,109,13,12
+Figure AI,Robotics,102,0,0
+Figma,Other,99,0,0
+RTX,Defense,96,81,5
+Boston Dynamics,Robotics,94,0,0
+Mariana Minerals,Other,93,0,0
+Cerebras,AI,92,0,0
+Nuro,Robotics,92,0,0
+Whatnot,Other,92,0,0
+Glean,AI,91,0,0
+Stratolaunch,Space,87,12,37
+Apptronik,Robotics,82,0,0
+PsiQuantum,Other,82,0,1
+IonQ,Other,81,4,0
+Hermeus,Defense,80,7,6
+Devoted Health,Other,78,0,0
+Neuralink,Other,78,0,0
+Zip,AI,77,0,0
+Hark,Other,76,0,0
+Temporal Technologies,AI,76,0,0
+Headway,Other,74,0,0
+Decagon,AI,73,0,0
+Stoke Space,Space,73,1,0
+Pomelo Care,Other,72,0,0
+Archer Aviation,Space,71,0,2
+Northwood Space,Space,71,4,3
+Planet Labs,Space,66,9,2
+ClearML,AI,64,1,0
+Together AI,AI,64,0,0
+Illumio,Other,62,0,0
+Mercury,Other,61,0,0
+Kong,AI,60,0,0
+Helion Energy,Other,57,0,0
+Athelas,Other,56,0,0
+Heron Power,Other,56,0,0
+Agility Robotics,Robotics,55,0,0
+Thinking Machines Lab,AI,54,0,0
+Hippocratic AI,AI,53,0,0
+SentiLink,Other,53,0,0
+Thyme Care,Other,53,0,0
+SpotOn,Other,52,0,0
+Xona Space Systems,Space,52,2,1
+Astro Mechanica,Space,49,1,0
+Instacart,Other,49,0,0
+OpenGov,Other,49,0,0
+Corgi Insurance,Other,48,0,0
+Inversion Space,Space,48,5,37
+Fal,AI,47,0,0
+Benchling,Other,45,0,0
+Confido,AI,45,0,0
+Wonderschool,Other,45,0,0
+Arc Boat Company,Other,44,0,0
+Tanium,Other,44,3,0
+Kalshi,Other,43,0,0
+Rain,Other,43,0,0
+Rillet,AI,43,0,0
+CodeRabbit,AI,42,0,0
+hud,AI,42,0,0
+Cohere,AI,41,1,0
+Hex Technologies,AI,41,0,0
+Mistral AI,AI,41,0,0
+Pivotal Future,Other,41,0,0
+Physical Intelligence,Robotics,40,0,0
+Weave Robotics,Robotics,40,0,0
+TENEX.AI,Other,39,0,0
+Braintrust Data,AI,38,0,0
+Loft Orbital,Space,38,0,0
+Tulip,Other,38,0,0
+Abridge,AI,36,0,0
+Sandbox VR,Other,36,0,0
+Saildrone,Defense,35,0,2
+ABL Space Systems,Space,34,8,1
+Carta,Other,34,0,0
+Everlaw,AI,34,0,0
+Mind Robotics,Robotics,34,0,0
+Abacus AI,AI,33,0,0
+LeoLabs,Space,33,9,2
+Verse Medical,Other,33,0,0
+Air Space Intelligence,Other,32,8,4
+Amca,Other,32,1,1
+Cross River,AI,32,0,0
+Fieldguide,AI,32,0,0
+Icarus Industries,Space,32,1,0
+Roboflow,AI,32,0,0
+Curri,Other,31,0,0
+Machina Labs,Robotics,31,1,0
+Kaizen Labs,AI,30,7,1
+Outset,AI,30,0,0
+Thatch,AI,30,0,0
+Aaru,Other,29,0,0
+Array Labs,Space,29,3,0
+BlackSky,Space,29,3,0
+Omada Health,Other,29,0,0
+Replit,AI,29,2,0
+Tennr,AI,29,0,0
+Cape,AI,28,5,2
+Hercules,AI,28,0,0
+Inferact,AI,28,0,0
+Juicebox,AI,28,0,0
+OpenRouter,AI,28,0,0
+Valon Labs,AI,28,0,0
+AirGarage,Other,27,0,0
+Periodic Labs,AI,27,0,0
+Runway,AI,27,0,0
+Senra Systems,AI,27,0,0
+Laminar,AI,26,0,0
+Crescent Space,Space,25,0,0
+David AI,AI,25,0,0
+Katalyst Space Technologies,Space,25,0,2
+ClickUp,AI,24,0,0
+Cresta,AI,24,0,0
+Venus Aerospace,Space,24,0,0
+Watney Robotics,Robotics,24,0,0
+Ambient,AI,23,0,0
+Clipboard,AI,23,0,0
+Helsing,Defense,23,4,4
+Mach9,AI,23,0,0
+Protege,AI,23,0,0
+Qualitate,AI,23,0,0
+Superpower,Other,23,0,0
+ElevenLabs,AI,22,1,0
+Envoy,AI,22,0,0
+Formation Bio,Other,22,0,0
+Forward Networks,Other,22,2,0
+HappyRobot,AI,22,0,0
+Mixpanel,AI,22,0,0
+OmniChat,Other,22,0,0
+Phil,Other,22,0,0
+Starburst,AI,22,1,0
+Arena,AI,21,0,0
+Hebbia,AI,21,0,0
+Sardine,Other,21,1,0
+Stuut,AI,21,0,0
+Turing.com,AI,21,0,0
+Unconventional AI,AI,21,0,0
+AIM Intelligent Machines,Robotics,20,0,0
+Crux,AI,20,0,0
+Earnin,Other,20,0,0
+Greptile,AI,20,0,0
+Kastle,AI,20,0,0
+Pave,AI,20,0,0
+Pump.co,AI,20,0,0
+Rune Technologies,Defense,20,11,0
+Sphinx Defense,Defense,20,7,13
+Ultima Genomics,Other,20,0,0
+Waymark,Other,20,0,0
+Ellipsis Health,AI,19,0,0
+Freenome,Other,19,0,0
+Gravitics,Space,19,0,1
+Lemonade,AI,19,0,0
+LiteLLM,AI,19,0,0
+Nash,AI,19,0,0
+Qumulo,Other,19,0,0
+Rendezvous Robotics,Robotics,19,1,1
+Socket.dev,Other,19,0,0
+Spoon,Other,19,0,0
+Terran Orbital,Space,19,9,7
+Ambience Healthcare,AI,18,0,0
+Candid Health,AI,18,0,0
+Doppel,Other,18,0,0
+Flow,AI,18,0,0
+Gamma,AI,18,0,0
+Gecko Robotics,Defense,18,0,0
+Latitude,AI,18,0,0
+Standard Nuclear,Other,18,0,0
+Trellis AI,AI,18,0,0
+BioRender,Other,17,0,0
+Garage,AI,17,0,0
+Insitro,Other,17,0,0
+Plasmidsaurus,Other,17,0,0
+Substack,AI,17,0,0
+Town,Other,17,0,0
+Ultra,Robotics,17,0,0
+Wardstone,Defense,17,11,3
+Chariot,AI,16,0,0
+Encord,AI,16,0,0
+Eve,AI,16,0,0
+Hedge,AI,16,0,0
+Instawork,AI,16,0,0
+krea.ai,AI,16,0,0
+Method Security,AI,16,2,0
+Multiply Labs,Robotics,16,0,0
+PointOne,AI,16,0,0
+Sent,Other,16,0,0
+Serve Robotics,Robotics,16,0,0
+Sesame,AI,16,0,0
+Tomorrow.io,Other,16,0,1
+Wrapbook,Other,16,0,0
+AnyScale,AI,15,0,0
+CLS Group,Other,15,0,0
+Numeral,Other,15,0,0
+Outtake,AI,15,0,0
+Quindar,Space,15,7,3
+Spire Global,Space,15,1,0
+UnitedMasters,AI,15,0,0
+Assembly HOA,AI,14,0,0
+Cantina,AI,14,0,0
+Capella Space,Space,14,1,0
+Charge Robotics,Robotics,14,0,0
+Harper,AI,14,0,0
+Lassie,Other,14,0,0
+Lumbra,Other,14,10,0
+Manifold Bio,Other,14,0,0
+Metriport,AI,14,0,0
+Mirage,AI,14,0,0
+Momentus,Space,14,7,1
+Raspberry AI,AI,14,0,0
+Salient,AI,14,0,0
+Sphere,AI,14,0,0
+Terranova,Other,14,0,0
+Turion Space,Space,14,3,9
+Yondu,Robotics,14,0,0
+Albedo,Space,13,1,0
+Avantos.ai,AI,13,0,0
+Descript,AI,13,0,0
+E2B,AI,13,0,0
+Entangl,AI,13,0,0
+Firecrawl,AI,13,0,0
+FirstWork,AI,13,0,0
+Labelbox,AI,13,0,0
+Leap,Other,13,0,0
+Method,AI,13,0,0
+Middesk,Other,13,0,0
+NewtonX,Other,13,0,0
+Pocket,AI,13,0,0
+Reframe (Glucobit),Other,13,0,0
+Rigetti Computing,Other,13,0,0
+Skylo,Space,13,0,0
+Sprinter Health,Other,13,0,0
+Stepful,Other,13,0,0
+Adaptive Security,Other,12,0,0
+Alchemy,AI,12,0,0
+AssemblyAI,AI,12,0,0
+Basic Capital,Other,12,0,0
+Clutch,AI,12,0,0
+Dialpad,AI,12,0,0
+Elliptic,Other,12,2,0
+FurtherAI,AI,12,0,0
+Kargo Technologies,Other,12,0,0
+Lance,Other,12,0,0
+Nox Metals,Robotics,12,0,0
+Partiful,AI,12,0,0
+Plug,Other,12,0,0
+Primer,AI,12,0,0
+Rippling,Other,12,0,0
+Tavus,AI,12,0,0
+AfterQuery,AI,11,0,0
+AiPrise,Other,11,0,0
+Asimov,Robotics,11,0,0
+Beam,AI,11,0,0
+Beyond Reach Labs,Other,11,0,0
+Blacksmith,AI,11,0,0
+Branch International,Other,11,0,0
+Chariot Defense,Defense,11,0,0
+DiligenceSquared,AI,11,0,0
+Eight Sleep,Other,11,0,0
+Finout,Other,11,0,0
+Flock Safety,Defense,11,0,0
+GITAI,Space,11,3,2
+Komodo Health,AI,11,0,0
+Luminai,AI,11,0,0
+Neighbor,AI,11,0,0
+Nori,Robotics,11,0,0
+Novig,AI,11,0,0
+Outpost,Space,11,1,0
+Retell AI,AI,11,0,0
+SyntheticFi,Other,11,0,0
+Tembo Health,Other,11,0,0
+Theseus,Robotics,11,0,0
+Vooma,AI,11,0,0
+Weave,AI,11,0,0
+Wordware,AI,11,0,0
+Yuzu Health,Other,11,0,0
+AKASA,AI,10,0,0
+Antioch,Space,10,0,0
+Ava Labs,Other,10,0,0
+Blink,AI,10,0,0
+Blissway,Defense,10,0,0
+BoldVoice,AI,10,0,0
+Broccoli AI,AI,10,0,0
+Character.AI,AI,10,0,0
+Conduit,AI,10,0,0
+Cyble,AI,10,0,0
+Domino Data Lab,AI,10,0,1
+Jeeves,AI,10,0,0
+Midstream Health,Other,10,0,0
+Octant,Other,10,0,0
+Phantom,Space,10,0,0
+Preload,Robotics,10,0,0
+Prenuvo,Other,10,0,0
+Pylon,AI,10,0,0
+Red Canyon Software,Space,10,1,0
+Scout Space,Space,10,4,0
+Simple AI,AI,10,0,0
+Sola,AI,10,0,0
+Spade,AI,10,0,0
+Talos,AI,10,0,0
+Thera,AI,10,0,0
+Topline Pro,AI,10,0,0
+TrueBiz,Other,10,0,0
+Unlimited Industries,AI,10,0,0
+Very Good Security,AI,10,0,0
+Vitalize,AI,10,0,0
+ZeroMark,Defense,10,0,3
+Ankr Health,AI,9,0,0
+Autonomous Technologies Group,AI,9,0,0
+Boom,Space,9,0,0
+Cedar,Other,9,0,0
+Clarion,AI,9,0,0
+Cleo,Other,9,0,0
+Collectly,Other,9,0,0
+Convex,AI,9,0,0
+Credal.ai,AI,9,0,0
+CX2,AI,9,4,1
+Draftwise,AI,9,0,0
+Eloquent AI,AI,9,0,0
+Exowatt,Other,9,0,0
+Generate,Other,9,0,0
+Genesis Molecular AI,Other,9,0,0
+Granica,AI,9,0,0
+Hedra,AI,9,0,0
+Infinitus Systems,AI,9,0,0
+Intro,AI,9,0,0
+ispace,Space,9,0,0
+Kobalt Labs,Other,9,0,0
+KoBold Metals,AI,9,0,0
+LearnLux Financial Wellbeing,Space,9,0,0
+Lio,AI,9,0,0
+maintouch,AI,9,0,0
+Maze Therapeutics,Other,9,0,0
+ModernFi,Other,9,0,0
+Monumint,AI,9,0,0
+Namespace,Other,9,0,0
+Nebulock,Other,9,0,0
+Pinecone,AI,9,0,0
+Pulse,AI,9,0,0
+Retool,AI,9,0,0
+Sameday,AI,9,0,0
+SigNoz,AI,9,0,0
+TrueFoundry,AI,9,0,0
+Truewind,AI,9,0,0
+"Veryfi, Inc.",AI,9,0,0
+Wefunder,Other,9,0,0
+WellTheory,Other,9,0,0
+9 Mothers,Defense,8,2,1
+Abacum,AI,8,0,0
+AgentMail,AI,8,0,0
+AiDash,Space,8,0,0
+Amplitude,AI,8,0,0
+Atomic Industries,Robotics,8,0,0
+Bluejay,AI,8,0,0
+Closure,Defense,8,0,0
+Coast,AI,8,0,0
+Complete,AI,8,0,0
+ConductorAI,Defense,8,6,0
+Coval,AI,8,0,0
+Firstbase.io,Other,8,0,0
+Freebuff,AI,8,0,0
+Infisical,Other,8,0,0
+Interfere,AI,8,0,0
+Lapel,AI,8,0,0
+Obviant,Other,8,1,3
+Olympian Motors,Other,8,0,0
+Oneleet,AI,8,0,0
+Pearl Health,Other,8,0,0
+Podium Automation,AI,8,0,0
+Prophet Security,Other,8,0,0
+Raindrop,AI,8,0,0
+Reflex,AI,8,0,0
+RevenueCat,Other,8,0,0
+Santé,AI,8,0,0
+Sieve,AI,8,0,0
+SnapLogic,AI,8,0,0
+Speak,AI,8,0,0
+Turquoise Health,Other,8,0,0
+Variance,AI,8,0,0
+VIDA Digital Identity,Other,8,0,0
+White Circle,Other,8,0,0
+Within,AI,8,0,0
+World Labs,AI,8,0,0
+Yubico,Other,8,0,0
+Adaptive,AI,7,0,0
+Agave,AI,7,0,0
+Alleviate Health,AI,7,0,0
+Basecamp Research,Other,7,0,0
+Black Forest Labs,AI,7,0,0
+Blue,AI,7,0,0
+BlueCargo,AI,7,0,0
+Camber,Other,7,0,0
+Cardinal,Other,7,0,0
+Claim Health,Other,7,0,0
+Contra,Other,7,0,0
+Coolbet,Other,7,0,0
+Cosmic Robotics,Space,7,0,0
+Counsel Health,AI,7,0,0
+Crustdata,AI,7,0,0
+DeepAware AI (Robotics Center of Silicon Valley),Robotics,7,0,0
+DoorDash,Other,7,0,0
+Ello,AI,7,0,0
+Greenlight,AI,7,0,0
+Honor,AI,7,0,0
+hyperexponential,AI,7,0,0
+Jarmin,Other,7,0,0
+Kapta Space,Space,7,0,2
+Karman Plus,Space,7,0,0
+Karumi,AI,7,0,0
+Locus Robotics,Robotics,7,0,0
+Material Security,Other,7,0,0
+Nautilus,AI,7,0,0
+Neuron7.ai,AI,7,0,0
+Oway,AI,7,0,0
+Popl,AI,7,0,0
+Porter,AI,7,0,0
+Prelim,Other,7,0,0
+Quora,AI,7,0,0
+Readily,AI,7,0,0
+Relling,Robotics,7,0,0
+Setpoint.io,Other,7,0,0
+SF Tensor,AI,7,0,0
+Solestial,Space,7,0,0
+Sprig,AI,7,0,0
+SpruceID,Defense,7,0,0
+Tandem,Space,7,0,0
+Titan,Space,7,0,0
+Triomics,AI,7,0,0
+Truemed,Other,7,0,0
+Vapi,AI,7,0,0
+Vector Legal,Other,7,0,0
+Worldcoin,AI,7,0,0
+AllSpace,Space,6,1,0
+Aptos Labs,Other,6,0,0
+ARQ,Space,6,0,0
+Artie,AI,6,0,0
+Axiom,Space,6,0,0
+Axle Health,AI,6,0,0
+Casco,AI,6,0,0
+CatchBack Cards,Other,6,0,0
+Circleback,AI,6,0,0
+Cobalt Robotics,Space,6,0,0
+Conductor Quantum,AI,6,0,0
+Conveo,AI,6,0,0
+Craniometrix,Other,6,0,0
+CrowdVolt,Space,6,0,0
+CTGT,AI,6,0,0
+Descope,Other,6,0,0
+Edgerun,Defense,6,0,0
+Elroy Air,Robotics,6,0,0
+Enode,Other,6,0,0
+Finch,Other,6,0,0
+Finta,AI,6,0,0
+FluxCap,AI,6,0,0
+Hadrius,AI,6,0,0
+Halluminate,AI,6,0,0
+Human Computer,Other,6,0,0
+Julius,AI,6,0,0
+Karat Financial,Other,6,0,0
+Kombo,AI,6,0,0
+Luminal,AI,6,0,0
+Mintlify,AI,6,0,0
+Moritz,Other,6,0,0
+MyOme,Other,6,0,0
+Naive,AI,6,0,0
+NanoNets,AI,6,0,0
+Nextera Robotics,Robotics,6,0,0
+Nowadays,AI,6,0,0
+Nuance Labs,Space,6,0,0
+Odys Aviation,Space,6,0,0
+OneChronos,AI,6,0,0
+Overview,Robotics,6,0,0
+Paces,AI,6,0,0
+Pair Team,Other,6,0,0
+PermitFlow,AI,6,0,0
+Pesto,Other,6,0,0
+Poly,AI,6,0,0
+Postscript,AI,6,0,0
+Prescience,Other,6,0,0
+Resend,AI,6,0,0
+Sim,AI,6,0,0
+Sleeper,AI,6,0,0
+Solve Intelligence,AI,6,0,0
+Soraban,AI,6,0,0
+Splash Inc.,Robotics,6,0,0
+Synapse Semiconductor,Defense,6,0,0
+Taktile,AI,6,0,0
+Tamarind Bio,AI,6,0,0
+Two Dots,AI,6,0,0
+UniSwap,AI,6,0,0
+Yummy Future,Robotics,6,0,0
+adyn,Other,5,0,0
+Alluxio,AI,5,0,0
+Amira Learning,AI,5,0,0
+Anchorage,AI,5,0,0
+Andromeda Surgical,Robotics,5,0,0
+Arketa,Other,5,0,0
+Artifact,AI,5,0,0
+Auctor,AI,5,0,0
+Aurelian,AI,5,0,0
+authzed,AI,5,0,0
+Automat,AI,5,0,0
+Axle,AI,5,0,0
+Bastion,AI,5,0,0
+Besimple AI,AI,5,0,0
+Bicara Therapeutics,Other,5,0,0
+Blackbird,AI,5,0,0
+Brellium,AI,5,0,0
+Browser Use,AI,5,0,0
+Careforce,AI,5,0,0
+Casca,AI,5,0,0
+Centaur,AI,5,0,0
+Chasi,Space,5,0,0
+Checkr,AI,5,0,0
+Chima,AI,5,0,0
+ClaimSorted,AI,5,0,0
+Cozmo AI,AI,5,0,0
+Daylight,Other,5,0,0
+Deepgram,AI,5,0,0
+Dispatch,Space,5,0,0
+Double,AI,5,0,0
+Dover,AI,5,0,0
+Endra,Other,5,0,0
+Flock Homes,Other,5,0,0
+Giga,AI,5,0,0
+Greenboard,AI,5,0,0
+Gridware,Other,5,0,0
+Healia,AI,5,0,0
+Inceptive,Other,5,0,0
+Inductive Bio,Other,5,0,0
+Jiga,Other,5,0,0
+Keycard,AI,5,0,0
+Laminar,AI,5,0,0
+Lumos,AI,5,0,0
+Manifest,Other,5,1,0
+Manufact (formerly mcp-use),AI,5,0,0
+MotherDuck,AI,5,0,0
+MURAL,Other,5,0,0
+ORA,Other,5,0,0
+Overlap,AI,5,0,0
+Pearpop,Other,5,0,0
+People.ai,AI,5,0,0
+Perseus Defense,Defense,5,0,0
+Phonely,AI,5,0,0
+Pliant,Space,5,0,0
+Posh,Other,5,0,0
+PostHog,AI,5,0,0
+Prolific,AI,5,0,0
+RADAR,AI,5,0,0
+Reacher,AI,5,0,0
+Recall.ai,AI,5,0,0
+Reditus Space,Space,5,0,0
+Reform,AI,5,0,0
+Relari,AI,5,0,0
+Rescale,AI,5,1,0
+Rubbrband,AI,5,0,0
+SalesPatriot,Defense,5,0,0
+Short Story,AI,5,0,0
+Silimate,AI,5,0,0
+SiPhox Health,Other,5,0,0
+Solo,AI,5,0,0
+SOMETHINGS,Other,5,0,0
+Strac,AI,5,0,0
+Structured AI,AI,5,0,0
+Swan,Other,5,1,0
+Swap,Other,5,0,0
+Synthio Labs,AI,5,0,0
+Tasklet,Space,5,0,0
+Terrakotta,AI,5,0,0
+The Prompting Company,AI,5,0,0
+Thirdlayer,AI,5,0,0
+Trayd,Other,5,0,0
+Udio,AI,5,0,0
+Usul,Defense,5,0,0
+Vertical Semiconductor,Other,5,0,0
+WARP,AI,5,0,0
+Abundant,AI,4,0,0
+Adam,AI,4,0,0
+Aleph,Other,4,0,0
+Alpha-9 Oncology,Other,4,0,0
+Ami,Other,4,0,0
+AnswerThis,AI,4,0,0
+Apolink,Space,4,0,0
+Apten,AI,4,0,0
+Aravolta,AI,4,0,0
+Asha Health,AI,4,0,0
+Ashby,AI,4,0,0
+Atlas,Other,4,0,0
+AtoB,Other,4,0,0
+Aviator,AI,4,0,0
+Bayesian Health,AI,4,0,0
+Bayworks,AI,4,0,0
+Bland AI,AI,4,0,0
+Bold,AI,4,0,0
+Booko,Other,4,0,0
+BotBuilt,Robotics,4,0,0
+Bretton AI,AI,4,0,0
+BuildBuddy,AI,4,0,0
+Cambio,AI,4,0,0
+Catena Labs,AI,4,0,0
+Clarasight,Other,4,0,0
+Clearest Health,AI,4,0,0
+Clicks Health,AI,4,0,0
+Clubhouse,AI,4,0,0
+Community Phone Company,AI,4,0,0
+Compa,AI,4,0,0
+Corgea,Defense,4,0,0
+Dedalus Labs,AI,4,0,0
+Dex,AI,4,0,0
+dili,AI,4,0,0
+Domu Technology Inc.,AI,4,0,0
+"DreamCraft Entertainment, Inc.",AI,4,0,0
+Drillbit,AI,4,0,0
+Ember,AI,4,0,0
+Emerge Career,AI,4,0,0
+Epsilon3,Space,4,1,1
+Feathery,Other,4,0,0
+Finosu,Other,4,0,0
+Flair Labs,AI,4,0,0
+FleetWorks,AI,4,0,0
+Flourish Schools,Space,4,0,0
+Fondo,AI,4,0,0
+Fortuna Health,Other,4,0,0
+Foundation Industries,Space,4,0,0
+Fractional,AI,4,0,0
+Fresco,AI,4,0,0
+Gauge,AI,4,0,0
+Gigs,AI,4,0,0
+Glass Health,AI,4,0,0
+GovEagle,Defense,4,0,0
+GrowthBook,AI,4,0,0
+Hologram Labs,AI,4,0,0
+Hugging Face,AI,4,0,0
+Infinite Machine,Other,4,0,0
+Inflection AI,AI,4,0,0
+Juno,Other,4,0,0
+Just Appraised,Other,4,0,0
+k-ID,AI,4,0,0
+Kindred,AI,4,0,0
+Kingdom,Other,4,0,0
+Landed,AI,4,0,0
+Latent,AI,4,0,0
+Laurence,Other,4,0,0
+Laylo,AI,4,0,0
+LightSource,Other,4,0,0
+MadeThis,AI,4,0,0
+Marengo,AI,4,0,0
+Mashgin,AI,4,0,0
+Mason,AI,4,0,0
+mdhub,AI,4,0,0
+Measured,AI,4,0,0
+Medplum,Other,4,0,0
+Mutiny,AI,4,0,0
+Nabla Bio,Other,4,0,0
+Nango,AI,4,0,0
+Neuromorphic,Robotics,4,0,0
+Nitrode,AI,4,0,0
+Niva,Space,4,0,0
+Novaflow,Other,4,0,0
+Novoflow,AI,4,0,0
+Nozomio,AI,4,0,0
+Ocular AI,AI,4,0,0
+Odyssey,AI,4,0,0
+OfferUp,Other,4,0,0
+Ohm,AI,4,0,0
+One Robot,Other,4,0,0
+OneSignal,AI,4,0,0
+Orbital Operations,Space,4,0,0
+Outerport,AI,4,0,0
+Pangea.app,AI,4,0,0
+Patch,AI,4,0,0
+Podium,AI,4,0,0
+Post,AI,4,0,0
+Prana,Other,4,0,0
+Praxis AI,Robotics,4,0,0
+Pure,AI,4,0,0
+Rational,AI,4,0,0
+Reason Machines,Other,4,0,0
+Redbird,AI,4,0,0
+Remi,AI,4,0,0
+Revyl,AI,4,0,0
+Rezo Therapeutics,AI,4,0,0
+Roame,AI,4,0,0
+Rudus,AI,4,0,0
+SafetyKit,AI,4,0,0
+Shepherd,AI,4,0,0
+Sixtyfour,AI,4,0,0
+Slingshot Aerospace,Space,4,3,0
+SnapMagic,AI,4,0,0
+Soff,AI,4,0,0
+Solana Foundation,Space,4,0,0
+Sourcegraph,AI,4,0,0
+Spine,Other,4,0,0
+Stoa,AI,4,0,0
+Streamable,AI,4,0,0
+Swif.ai,Other,4,0,0
+Taiga,AI,4,0,0
+Terranox AI,Space,4,0,0
+The Subvocal Company,Other,4,0,0
+Theorem,AI,4,0,0
+Tilt (f.k.a. Delphia),AI,4,0,0
+Topkey,Other,4,0,0
+TraceRoot.AI,AI,4,0,0
+TrainLoop,AI,4,0,0
+Uplane,AI,4,0,0
+Vantage,AI,4,0,0
+Variant,AI,4,0,0
+Varos,AI,4,0,0
+Vendra,Defense,4,0,0
+Veritus,AI,4,0,0
+Vori,Other,4,0,0
+Vulcan Technologies,AI,4,0,0
+Willow,AI,4,0,0
+Zensors,AI,4,0,0
+Zettascale,AI,4,0,0
+Zuddl,AI,4,0,0
+Zus Health,Other,4,0,0
+Adialante,Other,3,0,0
+Airgoods,AI,3,0,0
+Airhart Aeronautics,Robotics,3,0,0
+Alpaca,Other,3,0,0
+Ambral,AI,3,0,0
+Apero Health,Other,3,0,0
+Apollo.io,AI,3,0,0
+Apprentice Health,Other,3,0,0
+AptDeco,AI,3,0,0
+Aqua,AI,3,0,0
+Artisan,AI,3,0,0
+Artos,Other,3,0,0
+Avallon AI,AI,3,0,0
+Avora,AI,3,0,0
+BeeSafe AI,Other,3,0,0
+Bild AI,AI,3,0,0
+BioStack Platforms,Space,3,0,0
+Blee,AI,3,0,0
+Bounce,Other,3,0,0
+Brighterway,AI,3,0,0
+Cair Health,AI,3,0,0
+Candle,AI,3,0,0
+Cekura,AI,3,0,0
+CharacterQuilt,AI,3,0,0
+Chestnut,AI,3,0,0
+Circle Medical,Other,3,0,0
+Clicks,AI,3,0,0
+Cluely,AI,3,0,0
+Codes Health,AI,3,0,0
+Cofertility,Other,3,0,0
+CollectWise,AI,3,0,0
+Concourse,AI,3,0,0
+Converge,AI,3,0,0
+Conviction,AI,3,0,0
+Cotool,Defense,3,0,0
+Cua,AI,3,0,0
+Current,Other,3,0,0
+Deep24,AI,3,0,0
+Delfino AI,AI,3,0,0
+Dill,Other,3,0,0
+Dualizer,AI,3,0,0
+Earli,Other,3,0,0
+Electric Air,AI,3,0,0
+Epidemic Sound,Other,3,0,0
+Epsilab,AI,3,0,0
+EquipmentShare,Other,3,0,0
+Ergo,AI,3,0,0
+Eventual,AI,3,0,0
+Eze,AI,3,0,0
+F2,AI,3,0,0
+Finni Health,Other,3,0,0
+Flockjay,AI,3,0,0
+Forge,AI,3,0,0
+Fuse AI,Other,3,0,0
+"Galactic Resource Utilization Space, Inc. (GRU Space)",Space,3,0,0
+General Astronautics,Space,3,1,0
+GetCrux,AI,3,0,0
+Glimpse,AI,3,0,0
+Godela,AI,3,0,0
+GoGoGrandparent,Other,3,0,0
+goodfin,AI,3,0,0
+Great Question,AI,3,0,0
+HackerRank,AI,3,0,0
+Helium,AI,3,0,0
+HiOperator,AI,3,0,0
+Humaans,AI,3,0,0
+Hyperbound,AI,3,0,0
+Hypotenuse AI,AI,3,0,0
+Idler,AI,3,0,0
+Imbue,Robotics,3,0,0
+InEvent,AI,3,0,0
+Infera,AI,3,0,0
+Inflection Space Systems,Space,3,0,0
+Inngest,AI,3,0,0
+Instrumentl,AI,3,0,0
+Ironclad,AI,3,0,0
+iSono Health,AI,3,0,0
+Jinba,AI,3,0,0
+Junction,AI,3,0,0
+JustAI,AI,3,0,0
+Kivo Health,Other,3,0,0
+Lamar Health,AI,3,0,0
+Lambda Robotics,Robotics,3,0,0
+Lightsprint,AI,3,0,0
+Liquid AI,AI,3,0,0
+Locke,AI,3,0,0
+Lodestar Space,Space,3,1,0
+LTSE,AI,3,0,0
+Lumari,AI,3,0,0
+LunaJoy Health,AI,3,0,0
+Magnetic,AI,3,0,0
+Manaflow,AI,3,0,0
+Margin,AI,3,0,0
+Matter Labs,Other,3,0,0
+Mednet,AI,3,0,0
+Million,AI,3,0,0
+MindFort,Defense,3,0,0
+Model ML,AI,3,0,0
+Modern Treasury,Other,3,0,0
+MSPilot,AI,3,0,0
+Mysten Labs,Other,3,0,0
+Nectar,Other,3,0,0
+Nessie,AI,3,0,0
+Nira Energy,Other,3,0,0
+Nixo,AI,3,0,0
+Nomic Bio,AI,3,0,0
+Notable Labs,Other,3,0,0
+Nourish,Other,3,0,0
+Nova Credit,Other,3,0,0
+Odeko,AI,3,0,0
+Omnistrate,AI,3,0,0
+OP Labs,Other,3,0,0
+Openbenchmarks,AI,3,0,0
+Orchestra,AI,3,0,0
+Orthogonal,Other,3,0,0
+Orum.io,Other,3,0,0
+Pasito,AI,3,0,0
+Pax,AI,3,0,0
+PAX Markets,AI,3,0,0
+Peppr AI,AI,3,0,0
+Phylo,AI,3,0,0
+Piramidal,AI,3,0,0
+Pirros,AI,3,0,0
+PlanetScale,AI,3,0,0
+Playground,Space,3,0,0
+PocketSuite,Other,3,0,0
+Poka Labs,AI,3,0,0
+Promise Studios,AI,3,0,0
+QualGent,AI,3,0,0
+Quartzy,Other,3,0,0
+Rally UXR,AI,3,0,0
+RamAIn,AI,3,0,0
+Rebolt,AI,3,0,0
+Reducto,AI,3,0,0
+Replo,AI,3,0,0
+RetailReady,AI,3,0,0
+RigUp,Other,3,0,0
+ROE,AI,3,0,0
+Rovi Health,AI,3,0,0
+SafeBeat,Other,3,0,0
+screenpipe,AI,3,0,0
+Selfin,Other,3,0,0
+Sendblue,AI,3,0,0
+Sentra,Other,3,0,0
+Shadeform,AI,3,0,0
+Simbie AI,Space,3,0,0
+SimplyInsured,Other,3,0,0
+Skyvern,Robotics,3,0,0
+Solum Health,AI,3,0,0
+Spellbrush,AI,3,0,0
+Spot Health,Other,3,0,0
+Spur,AI,3,0,0
+Stability AI,AI,3,0,0
+Stacksync,AI,3,0,0
+Steinmetz,Other,3,0,0
+Strada,AI,3,0,0
+Stream Security,Other,3,0,0
+Svix,AI,3,0,0
+Syntra,AI,3,0,0
+Tailor,AI,3,0,0
+Tempo,AI,3,0,0
+Tracecat,AI,3,0,0
+Trata,AI,3,0,0
+TrueClaim,Other,3,0,0
+Turing Labs Inc.,AI,3,0,0
+Unsiloed AI,AI,3,0,0
+Vela,Other,3,0,0
+Vena Vitals,Other,3,0,0
+Verdun,AI,3,0,0
+Vitally.io,Other,3,0,0
+Wayline,AI,3,0,0
+Webflow,AI,3,0,0
+WorkBoard,AI,3,0,0
+Yarn,AI,3,0,0
+Zaymo,AI,3,0,0
+Zentail,AI,3,0,0
+a0.dev,Space,2,0,0
+Accend,AI,2,0,0
+Adaptional,Space,2,0,0
+Aemon,Other,2,0,0
+AgentPhone,AI,2,0,0
+Akute Health,Other,2,0,0
+Alex,AI,2,0,0
+Alguna,AI,2,0,0
+Alinea,AI,2,0,0
+Alpha Vantage,AI,2,0,0
+Andy AI,AI,2,0,0
+Anthrogen,AI,2,0,0
+Apollo,Other,2,0,0
+Arden,AI,2,0,0
+Arini,AI,2,0,0
+Arpari,Other,2,0,0
+Assembly,AI,2,0,0
+Astroforge,Space,2,0,0
+Atomic,AI,2,0,0
+"Autoresearch, Inc.",AI,2,0,0
+Autostep,Other,2,0,0
+Avent,Space,2,0,0
+AviaryAI,AI,2,0,0
+b12 Labs,Robotics,2,0,0
+Benepass,Other,2,0,0
+BetterBasket,AI,2,0,0
+BillionToOne,Other,2,0,0
+Brainbase Labs,AI,2,0,0
+Bunkerhill Health,AI,2,0,0
+Buoyant Aero,Robotics,2,0,0
+Canary Technologies,AI,2,0,0
+Capix,Other,2,0,0
+Capy,AI,2,0,0
+Cargo,AI,2,0,0
+Castle,Other,2,0,0
+Cercli,Other,2,0,0
+Cinder,AI,2,0,0
+CircuitHub,Robotics,2,0,0
+Clara,AI,2,0,0
+ClassDojo,AI,2,0,0
+COACH,AI,2,0,0
+Code Four,Defense,2,0,0
+Coinrule,AI,2,0,0
+Conduit,AI,2,0,0
+Confident AI,AI,2,0,0
+Context.dev,AI,2,0,0
+Coverage Cat,AI,2,0,0
+Dalus,AI,2,0,0
+Dart,AI,2,0,0
+Darwin,Robotics,2,0,0
+Dench.com,AI,2,0,0
+Diffuse Bio,AI,2,0,0
+Dime,Other,2,0,0
+"Diode Computers, Inc.",AI,2,0,0
+doola,AI,2,0,0
+DryMerge,AI,2,0,0
+Duckie,AI,2,0,0
+Edviro,AI,2,0,0
+Ekho,AI,2,0,0
+Elevate (formerly Bloom),AI,2,0,0
+Emergent,AI,2,0,0
+Epinoma,Other,2,0,0
+Equal1,Other,2,0,0
+Etleap,AI,2,0,0
+Event Horizon Labs,AI,2,0,0
+Experiential Labs,AI,2,0,0
+Fenrock AI,AI,2,0,0
+Fernstone,AI,2,0,0
+Financial Datasets,AI,2,0,0
+Fleetline,AI,2,0,0
+Flipturn,AI,2,0,0
+Floot,AI,2,0,0
+flowscope,AI,2,0,0
+FlutterFlow,AI,2,0,0
+Forage,AI,2,0,0
+Formance,Other,2,0,0
+Glacier,Robotics,2,0,0
+Glasskube,Other,2,0,0
+Glen,AI,2,0,0
+GloGlo,AI,2,0,0
+GOAT Group,AI,2,0,0
+GoLinks,AI,2,0,0
+Guardian RF,Defense,2,0,0
+Hamming AI,AI,2,0,0
+Helios Intelligence,AI,2,0,0
+Heron Data,AI,2,0,0
+"Hestus, Inc.",AI,2,0,0
+HillStar,AI,2,0,0
+Human Archive,Robotics,2,0,0
+Hyde,Other,2,0,0
+Hype,AI,2,0,0
+Hypercubic,Other,2,0,0
+Hyperspell,AI,2,0,0
+Imply,AI,2,0,0
+Interstellar Lab,Space,2,0,0
+Intryc,AI,2,0,0
+IronLedger.ai,AI,2,0,0
+Journey,AI,2,0,0
+Joy,AI,2,0,0
+Kairox Systems,Defense,2,0,0
+kapa.ai,AI,2,0,0
+Keye,AI,2,0,0
+Kinro,Other,2,0,0
+Klaimee,AI,2,0,0
+Kontigo,AI,2,0,0
+Lanesurf,AI,2,0,0
+LATO,AI,2,0,0
+Ledge,AI,2,0,0
+Legalist,Other,2,0,0
+Lemma,AI,2,0,0
+LemonLime,AI,2,0,0
+Leona Health,Other,2,0,0
+Lightberry,Robotics,2,0,0
+Lightspark,Other,2,0,0
+Limrun,AI,2,0,0
+Litmus,AI,2,0,0
+Loombotic,Other,2,0,0
+Marble,AI,2,0,0
+Maywood,AI,2,0,0
+Mbodi AI,Robotics,2,0,0
+Mend,Other,2,0,0
+Meticulate,AI,2,0,0
+Middleware,AI,2,0,0
+Misprint,AI,2,0,0
+Model AI,Space,2,0,0
+Multifactor,Other,2,0,0
+Newton,AI,2,0,0
+Nine Fives,Space,2,0,0
+NOSO LABS,AI,2,0,0
+Numen,AI,2,0,0
+OctaPulse,Other,2,0,0
+OffDeal,AI,2,0,0
+OneSchema,AI,2,0,0
+Onlook,AI,2,0,0
+OpenSea,Other,2,0,0
+OpenWork,Space,2,0,0
+OpsMill,Space,2,0,0
+Origin,AI,2,0,0
+Oxygen,AI,2,0,0
+Palmstreet,AI,2,0,0
+Paradigm,Other,2,0,0
+Paragon,Other,2,0,0
+Parameter (fka Hex Security),Other,2,0,0
+Passport,Defense,2,0,0
+Pax Historia,AI,2,0,0
+Pharos,AI,2,0,0
+Pier,AI,2,0,0
+Pine Park Health,Space,2,0,0
+Pirouette Pharma,Other,2,0,0
+Pivot Robotics,Robotics,2,0,0
+Polymath,Other,2,0,0
+Polymath Robotics,Robotics,2,0,0
+Powerline,Other,2,0,0
+Proof of Human,Other,2,0,0
+ProSights,AI,2,0,0
+Prosper,AI,2,0,0
+Protex AI,AI,2,0,0
+ProvenMetal,Other,2,0,0
+Quadrant Health,AI,2,0,0
+Ramani,AI,2,0,0
+Raycaster,AI,2,0,0
+Rebill,Other,2,0,0
+Recurrency,AI,2,0,0
+Relace,AI,2,0,0
+Replicas,AI,2,0,0
+Revamp,AI,2,0,0
+Rinse,AI,2,0,0
+RMFG,Robotics,2,0,0
+Rollstack,AI,2,0,0
+Rove,AI,2,0,0
+Ruma Care,Other,2,0,0
+Runtime,AI,2,0,0
+Salus,AI,2,0,0
+Sapling.ai,AI,2,0,0
+Sava,AI,2,0,0
+Scaler,Other,2,0,0
+Scispot,AI,2,0,0
+Scott AI,AI,2,0,0
+Scout,AI,2,0,0
+Sequence,Other,2,0,0
+Sevaro,Other,2,0,0
+Sherpa,Space,2,0,0
+SID,AI,2,0,0
+Sira,Other,2,0,0
+Skyways,Robotics,2,0,0
+Smalls,Other,2,0,0
+Social Radar,AI,2,0,0
+Sorting Robotics,Robotics,2,0,0
+sound.xyz,Other,2,0,0
+Spark,AI,2,0,0
+Speedy Labs,AI,2,0,0
+Spyglass Software,Space,2,0,0
+Stable,AI,2,0,0
+Standout,AI,2,0,0
+Stardex,AI,2,0,0
+Storyboarder,AI,2,0,0
+SubImage,AI,2,0,0
+Super Powers Mobility (SPM),Other,2,0,0
+Superset,AI,2,0,0
+Surface Labs,AI,2,0,0
+Swayable,AI,2,0,0
+SwiftSku,AI,2,0,0
+Sygaldry Technologies,Space,2,0,0
+Synthetic Society,Other,2,0,0
+Taskade,AI,2,0,0
+TaxGPT,AI,2,0,0
+Telmai,AI,2,0,0
+Tesora,AI,2,0,0
+Thunkable,AI,2,0,0
+Tinfoil,AI,2,0,0
+Torus,AI,2,0,0
+Totalis,Other,2,0,0
+Tractian,AI,2,0,0
+Treasury Prime,Other,2,0,0
+Trellis,Other,2,0,0
+TrueVault,Other,2,0,0
+Truss,AI,2,0,0
+Unbound,AI,2,0,0
+Unusual,AI,2,0,0
+Vanta,Other,2,0,0
+VectorShift,AI,2,0,0
+Ventura,Space,2,0,0
+Verne Robotics,Robotics,2,0,0
+Vetcove,Other,2,0,0
+Village,Other,2,0,0
+Vitable Health,Other,2,0,0
+Voicepanel,Other,2,0,0
+Voltair,Robotics,2,0,0
+Vouch,Other,2,0,0
+Waydev,AI,2,0,0
+Wedge,Other,2,0,0
+Weekday,AI,2,0,0
+Whalesync,Other,2,0,0
+Wingman Law,AI,2,0,0
+Y/n,Space,2,0,0
+Yuma AI,AI,2,0,0
+10x,Other,1,0,0
+10x Science,AI,1,0,0
+222,AI,1,0,0
+83 Sciences,AI,1,0,0
+Academia,Other,1,0,0
+Accord,AI,1,0,0
+Acely,AI,1,0,0
+Activeloop,AI,1,0,0
+Adentris,AI,1,0,0
+Agapé,Other,1,0,0
+Agency,Other,1,0,0
+Aglide,Other,1,0,0
+AIVideo.com,AI,1,0,0
+Aktoria Robotics,Robotics,1,0,0
+Alethea AI,AI,1,0,0
+Alex,AI,1,0,0
+Alkali,AI,1,0,0
+Allia Health,AI,1,0,0
+Allus AI,Robotics,1,0,0
+Almond,Robotics,1,0,0
+Amboras,AI,1,0,0
+Anima,AI,1,0,0
+Antigen,Defense,1,0,0
+"Applied Electrodynamics, Inc.",Defense,1,0,0
+ArchiLabs,AI,1,0,0
+Ardent,AI,1,0,0
+Arva AI,AI,1,0,0
+Aseon Labs,Robotics,1,0,0
+aSim,AI,1,0,0
+Aspect,Other,1,0,0
+Aspire,Other,1,0,0
+Astraea,Space,1,0,0
+Atlia,AI,1,0,0
+atopile,Other,1,0,0
+Atropos Health,Other,1,0,0
+Attain,AI,1,0,0
+attimet,AI,1,0,0
+Attune,AI,1,0,0
+Aurorin CAD,Space,1,0,0
+Autosana,Space,1,0,0
+AutoSitu,Other,1,0,0
+Avoca,AI,1,0,0
+Axal,Robotics,1,0,0
+Axel Travel,Other,1,0,0
+Azalea Robotics Corporation,Space,1,0,0
+Azra Games,Other,1,0,0
+Backflip,AI,1,0,0
+BelozFi,Other,1,0,0
+BIK,AI,1,0,0
+Biocatch,Other,1,0,0
+Bitmovin,AI,1,0,0
+Blue Onion,AI,1,0,0
+Blue Skies Space,Space,1,0,0
+BLUUMBIO,Other,1,0,0
+Bolto,AI,1,0,0
+Bonfire Studios,AI,1,0,0
+BootLoop,AI,1,0,0
+Boundary,AI,1,0,0
+Bountiful,AI,1,0,0
+Bree,Other,1,0,0
+Brilliant Smart Home,Other,1,0,0
+burnt,AI,1,0,0
+Cactus,AI,1,0,0
+Calltree,AI,1,0,0
+Cambium,Other,1,0,0
+Candor,Space,1,0,0
+Cardinal Gray,AI,1,0,0
+CareSwift,AI,1,0,0
+Carma,AI,1,0,0
+Cascade Space,Space,1,0,0
+CellType,Space,1,0,0
+Cerulion,Other,1,0,0
+Chargezoom,AI,1,0,0
+ChartHop,AI,1,0,0
+Clad,AI,1,0,0
+Clerk,AI,1,0,0
+CloudCruise,AI,1,0,0
+CodeAnt AI,AI,1,0,0
+CommodityAI,AI,1,0,0
+Complif,Other,1,0,0
+Constant,AI,1,0,0
+Contrario,AI,1,0,0
+Copperlane,AI,1,0,0
+CopyCat,AI,1,0,0
+Corelayer,AI,1,0,0
+Cova,AI,1,0,0
+Covera,AI,1,0,0
+Crew,AI,1,0,0
+Culdesac,Other,1,0,0
+Danti,Robotics,1,0,0
+Data Driven Bioscience,AI,1,0,0
+Datafold,AI,1,0,0
+Dataland,AI,1,0,0
+Dataleap,AI,1,0,0
+DeepGrove,AI,1,0,0
+Deepnight,Defense,1,0,0
+Deeptrace,AI,1,0,0
+Denta,AI,1,0,0
+DigiBuild,AI,1,0,0
+Digipals,AI,1,0,0
+Discovered Materials,AI,1,0,0
+Ditto,AI,1,0,0
+Docura Health,Other,1,0,0
+Dodo,AI,1,0,0
+Dots 💸,AI,1,0,0
+Dripos,AI,1,0,0
+Durate,Other,1,0,0
+Dyneti Technologies,AI,1,0,0
+Dyno Therapeutics,Other,1,0,0
+Eden,AI,1,0,0
+Educato,AI,1,0,0
+EffiGov,Defense,1,0,0
+EigenLayer,AI,1,0,0
+Elevate,AI,1,0,0
+Ellipsis,AI,1,0,0
+Exonic,AI,1,0,0
+Faire,AI,1,0,0
+Farcast,Space,1,0,0
+Fathom.io,Space,1,0,0
+Fifth Door,AI,1,0,0
+Filmhub,AI,1,0,0
+Finn,Other,1,0,0
+FINNY AI,AI,1,0,0
+FIRST,Other,1,0,0
+Flagright,AI,1,0,0
+Flai,Space,1,0,0
+Flex,AI,1,0,0
+FlexDesk,AI,1,0,0
+Flick,AI,1,0,0
+Flint,AI,1,0,0
+Flint,AI,1,0,0
+Function of Beauty,AI,1,0,0
+GatherHQ,AI,1,0,0
+Gemnote,AI,1,0,0
+GETASAP,Space,1,0,0
+GiveCampus,AI,1,0,0
+Giveffect,AI,1,0,0
+Gooseworks,AI,1,0,0
+GroundControl,Space,1,0,0
+GUILD,AI,1,1,0
+Gym Class - by IRL Studios,AI,1,0,0
+Handle.com,Other,1,0,0
+Handoff,AI,1,0,0
+Haplotype Labs,Other,1,0,0
+Haven,Other,1,0,0
+Haven,AI,1,0,0
+Health Harbor,AI,1,0,0
+HealthKey,AI,1,0,0
+Hellometer,AI,1,0,0
+HERA,Other,1,0,0
+Hirebolt,Other,1,0,0
+Hiro Systems,AI,1,0,0
+HOKALI,AI,1,0,0
+Hotplate,AI,1,0,0
+Hub.xyz,AI,1,0,0
+Humwork,Space,1,0,0
+Ignition Benefits,AI,1,0,0
+Imagine AI,Space,1,0,0
+Imprezia,AI,1,0,0
+inBuild,Other,1,0,0
+Indemni,AI,1,0,0
+Infer,AI,1,0,0
+Infinite,AI,1,0,0
+Informed K12,AI,1,0,0
+Intelligence Factory,Robotics,1,0,0
+Interfaze,AI,1,0,0
+Invert,AI,1,0,0
+IRPI,Space,1,0,0
+item,AI,1,0,0
+Jeevy Fabrication,AI,1,0,0
+JITX,AI,1,0,0
+Juxta,AI,1,0,0
+KaiPod Learning,AI,1,0,0
+Kaizen,AI,1,0,0
+Kalpa Labs,AI,1,0,0
+Kepler Communications,Space,1,0,0
+Kino AI,AI,1,0,0
+Klavis AI,AI,1,0,0
+Knowtex,AI,1,0,0
+Kodex,AI,1,0,0
+Koyal,AI,1,0,0
+Latted,AI,1,0,0
+Layers,AI,1,0,0
+Layerup,AI,1,0,0
+Leena AI,AI,1,0,0
+Legora,AI,1,0,0
+Letter AI,AI,1,0,0
+Letterdrop,AI,1,0,0
+LFcarry,AI,1,0,0
+Light,Other,1,0,0
+Lighthouz AI,AI,1,0,0
+Lightly,AI,1,0,0
+LineLeap,AI,1,0,0
+Liquid Compute,AI,1,0,0
+LiveFlow,AI,1,0,0
+Locata,Other,1,0,0
+Logical,AI,1,0,0
+loopfour,AI,1,0,0
+Loops,AI,1,0,0
+LootRush,Other,1,0,0
+Luca IQ,AI,1,0,0
+Lucid,AI,1,0,0
+Luthor,AI,1,0,0
+Macadamia,AI,1,0,0
+Magic Patterns,AI,1,0,0
+Management Leadership for Tomorrow,AI,1,0,0
+MangoDesk,AI,1,0,0
+Mantle,Robotics,1,0,0
+Maritime Fusion,Other,1,0,0
+Matik,AI,1,0,0
+Matter,Other,1,0,0
+Maven Bio,AI,1,0,0
+Meru Health,Other,1,0,0
+Metal,AI,1,0,0
+Metalware,AI,1,0,0
+Meticulous,AI,1,0,0
+Mineflow,AI,1,0,0
+Minicor,Space,1,0,0
+Miso,AI,1,0,0
+Miso Labs,AI,1,0,0
+Miyagi Labs,Other,1,0,0
+Mobius Materials,Robotics,1,0,0
+MochaCare,Other,1,0,0
+MOCHI.TV,AI,1,0,0
+Modern Health,Other,1,0,0
+Moment Energy,Other,1,0,0
+Moonset Health,Space,1,0,0
+Mosaic,Other,1,0,0
+Motion,AI,1,0,0
+Multiplier,AI,1,0,0
+Mux,AI,1,0,0
+Muzz,AI,1,0,0
+Mytos,Other,1,0,0
+Nabis,Other,1,0,0
+Near Space Labs,Space,1,0,0
+Nest Genomics,Other,1,0,0
+Nestor,AI,1,0,0
+Netomi,AI,1,0,0
+Nimble,AI,1,0,0
+Notabene,Other,1,0,0
+Offstream,AI,1,0,0
+Opalite Health,Other,1,0,0
+Open,AI,1,0,0
+Opencall.ai,AI,1,0,0
+Openmart,AI,1,0,0
+OpenSpec,Other,1,0,0
+Ophelia,Other,1,0,0
+Orange Slice,AI,1,0,0
+Orca Aerospace,Space,1,0,0
+OS3,Robotics,1,0,0
+Osmosis,AI,1,0,0
+OWNY,AI,1,0,0
+Oxus,Other,1,0,0
+Pair AI,AI,1,0,0
+Panels,AI,1,0,0
+Pangolin,AI,1,0,0
+Paragon,Space,1,0,0
+Parallel Bio,Other,1,0,0
+Parametric,Robotics,1,0,0
+Parasma,AI,1,0,0
+Partcl,Other,1,0,0
+Payna,AI,1,0,0
+Pennant,AI,1,0,0
+Per Diem,AI,1,0,0
+PerfectBit,AI,1,0,0
+PgDog,AI,1,0,0
+Photonium,AI,1,0,0
+Pillar,AI,1,0,0
+Piris Labs,AI,1,0,0
+Players' Lounge,AI,1,0,0
+Ploy,Other,1,0,0
+Pluto,AI,1,0,0
+Powder,AI,1,0,0
+Prequel,Other,1,0,0
+Privateer,Defense,1,0,0
+Proception Inc,Robotics,1,0,0
+Prodigal,AI,1,0,0
+Project 11,Space,1,0,0
+Proliferate,AI,1,0,0
+Promptless,AI,1,0,0
+Proto,Other,1,0,0
+Proven Group,AI,1,0,0
+Proximitty,Other,1,0,0
+QuestDB,Other,1,0,0
+Quill,AI,1,0,0
+Quill Bills,AI,1,0,0
+Radical,Space,1,0,0
+Ralo,AI,1,0,0
+Rasa,AI,1,0,0
+Raven Space Systems,Space,1,0,0
+Rebulk,AI,1,0,0
+Recidiviz,Other,1,0,0
+Reforged Labs,AI,1,0,0
+Resquared,AI,1,0,0
+RetailNext,Other,1,0,0
+RetroFix,Space,1,0,0
+Rev Genomics,Other,1,0,0
+Reviving Mind,Other,1,0,0
+Reworkd,AI,1,0,0
+Rhem Labs,Robotics,1,0,0
+Riot,AI,1,0,0
+Roforco,Other,1,0,0
+Rulebricks,AI,1,0,0
+Ryvn,AI,1,0,0
+SafeButler,Other,1,0,0
+SafetyWing,Other,1,0,0
+Samora AI,AI,1,0,0
+Scalar Field,AI,1,0,0
+Seam,AI,1,0,0
+Semble AI,Defense,1,0,0
+Sendbird,AI,1,0,0
+Serve AI,AI,1,0,0
+Shape (ShapeScale),AI,1,0,0
+Shiboleth,Other,1,0,0
+Shimmer,Other,1,0,0
+Shiraz AI,Robotics,1,0,0
+SilkChart,AI,1,0,0
+Silurian,AI,1,0,0
+Slash,AI,1,0,0
+Slate Technologies,AI,1,0,0
+Smartcuts,AI,1,0,0
+Snackpass,AI,1,0,0
+Socratix AI,AI,1,0,0
+Solidroad,AI,1,0,0
+Solva,AI,1,0,0
+Sonatoria,AI,1,0,0
+Sonia,AI,1,0,0
+Soria,AI,1,0,0
+Sourcebot,AI,1,0,0
+Specific Labs,AI,1,0,0
+Speko,AI,1,0,0
+Spice Data,AI,1,0,0
+Spott,AI,1,0,0
+Standard AI,AI,1,0,0
+Starcloud,Space,1,0,0
+"Sterling Labs, Inc",AI,1,0,0
+Storylane,AI,1,0,0
+Streak,AI,1,0,0
+Strive Math,AI,1,0,0
+Substrate,AI,1,0,0
+Sully.ai,AI,1,0,0
+SuperTokens,Other,1,0,0
+Sweep,AI,1,0,0
+Taiv,AI,1,0,0
+Teller Novel,Other,1,0,0
+Tenor,AI,1,0,0
+Text Blaze,AI,1,0,0
+Text.ai,AI,1,0,0
+The Believer Company,AI,1,0,0
+The Juggernaut,AI,1,0,0
+Theorycraft Games,AI,1,0,0
+Thunder Compute,AI,1,0,0
+Toothy AI,AI,1,0,0
+Tovala,Other,1,0,0
+Trainy,AI,1,0,0
+TransAstra Corporation,Space,1,0,0
+TRM Labs,AI,1,0,0
+Tuesday Labs,Robotics,1,0,0
+Turnstone,AI,1,0,0
+Type,AI,1,0,0
+Ubicloud,AI,1,0,0
+Unlock,Space,1,0,0
+Unsloth AI,AI,1,0,0
+Untether Labs,Other,1,0,0
+Upsolve,Other,1,0,0
+Vector,Space,1,0,0
+Vendora,AI,1,0,0
+Venu AI,AI,1,0,0
+VergeSense,AI,1,0,0
+"Vernius Systems, Inc.",Defense,1,0,0
+VideoGen,AI,1,0,0
+Vinci Games,AI,1,0,0
+Visibl Semiconductors,Space,1,0,0
+VoiceOS,Other,1,0,0
+Volaren Inc.,AI,1,0,0
+Voltic,Other,1,0,0
+Voyager,Other,1,0,0
+VOYGR,Space,1,0,0
+Waddle Labs,Robotics,1,0,0
+Wavelength,AI,1,0,0
+Wayco,Other,1,0,0
+Workers IO,AI,1,0,0
+World View,Space,1,0,0
+Wright Electric,Space,1,0,0
+Yassir,Other,1,0,0
+YouShift,AI,1,0,0
+Zarna,AI,1,0,0
+Zatanna,Other,1,0,0
+Zen,AI,1,0,0
+Zep AI,AI,1,0,0
+Zócalo Health,Other,1,0,0
+Zolvo,AI,1,0,0
+Zymbly,Other,1,0,0
